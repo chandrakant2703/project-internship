@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with HTML",
+    "shortDescription": "Learn the basics of HTML and build your first webpage.",
+    "thumbnail": "image/html.png",
+    "content": "This is the full content of the HTML blog. It covers headings, paragraphs, links, images, and more.",
+    "category": "HTML"
+  },
+  {
+    "id": 2,
+    "title": "Styling with CSS",
+    "shortDescription": "Enhance your website design using CSS styles.",
+    "thumbnail": "image/css.png",
+    "content": "This is the full content of the CSS blog. It covers selectors, colors, layouts, and animations.",
+    "category": "CSS"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Basics",
+    "shortDescription": "Add interactivity to your web pages with JavaScript.",
+    "thumbnail": "image/javascript.png",
+    "content": "This is the full content of the JavaScript blog. It covers variables, functions, events, and DOM manipulation.",
+    "category": "JavaScript"
+  },
+  {
+    "id": 4,
+    "title": "Understanding React Hooks",
+    "shortDescription": "A deep dive into React Hooks and how they simplify state management.",
+    "thumbnail": "image/react.png",
+    "content": "React Hooks were introduced in version 16.8...",
+    "category": "React"
+  },
+  {
+    "id": 5,
+    "title": "Top 10 VS Code Extensions",
+    "shortDescription": "Visual Studio Code (VS Code) is a free, open-source, and cross-platform source code editor developed by Microsoft. It is designed to be lightweight yet powerful, combining core code editing features with a rich ecosystem of extensions for enhanced functionality.",
+    "thumbnail": "image/vs code.png",
+    "content": "Visual Studio Code is highly customizable with extensions...",
+    "category": "Tools"
+  },
+  {
+    "id": 6,
+    "title": "Getting Started with Python",
+    "shortDescription": "An introduction to Python programming for beginners.",
+    "thumbnail": "image/python.png",
+    "content": "Python is known for its simplicity and readability....",
+    "category": "Python"
+  },
+  {
+    "id": 7,
+    "title": "Mastering Git & GitHub",
+    "shortDescription": "Learn how to use Git and GitHub for version control.",
+    "thumbnail": "image/github.png",
+    "content": "Git is a powerful version control system that helps developers...",
+    "category": "Tools"
+  },
+  {
+    "id": 8,
+    "title": "Building REST APIs with Node.js",
+    "shortDescription": "Step-by-step guide to building RESTful APIs in Node.js.",
+    "thumbnail": "image/node.png",
+    "content": "Node.js provides a great environment to build REST APIs...",
+    "category": "Node.js"
+  }
+]
